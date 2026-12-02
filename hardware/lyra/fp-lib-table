@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lyra") (type "KiCad") (uri "/home/milind/Pcb-Design/fabricate/lyra/libs/lyra.pretty") (options "") (descr "Lyra project components"))
+	(lib (name "lyra_manual") (type "KiCad") (uri "/home/milind/Pcb-Design/fabricate/lyra/libs/lyra_manual.pretty") (options "") (descr "Lyra project components"))
+	(lib (name "lyra_mech") (type "KiCad") (uri "/home/milind/Pcb-Design/fabricate/lyra/libs/lyra_mech.pretty") (options "") (descr "Lyra project components"))
+)

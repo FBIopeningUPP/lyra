@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "lyra")(type "KiCad")(uri "${KIPRJMOD}/../../libs/lyra.kicad_sym")(options "")(descr "Lyra project components"))
+  (lib (name "lyra_manual")(type "KiCad")(uri "${KIPRJMOD}/../../libs/lyra_manual.kicad_sym")(options "")(descr "Lyra project components"))
+  (lib (name "lyra_mech")(type "KiCad")(uri "${KIPRJMOD}/../../libs/lyra_mech.kicad_sym")(options "")(descr "Lyra project components"))
+)

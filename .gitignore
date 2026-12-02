@@ -1,0 +1,28 @@
+# KiCad lock & temporary files
+~*.lck
+*.lck
+_autosave-*
+*-save.*
+
+# KiCad backups & local history
+*-backups/
+.history/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad local workspace / user state
+*.kicad_prl
+fp-info-cache
+
+# KiCad generated outputs (optional / regenerate from source)
+*.erc
+*.rpt
+*.net
+*.xml
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
