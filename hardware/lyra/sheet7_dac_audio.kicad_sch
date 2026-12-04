@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "e3a68b33-f660-4d9a-9972-12983f62dd6c")
 	(paper "A3")
+	(title_block
+		(title "DAC and Audio Outputs")
+	)
 	(lib_symbols
 		(symbol "PCM_Capacitor_US_AKL:C_0603"
 			(body_styles demorgan)
@@ -829,7 +832,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 35.56 0)
 					(length 2.54)
 					(name "SCL"
@@ -847,7 +850,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 22.86 0)
 					(length 2.54)
 					(name "SDIN1"
@@ -865,7 +868,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 22.86 -2.54 180)
 					(length 2.54)
 					(name "TSO"
@@ -883,7 +886,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -22.86 -22.86 0)
 					(length 2.54)
 					(name "VD"
@@ -901,7 +904,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 45.72 0)
 					(length 2.54)
 					(name "FILT+"
@@ -919,7 +922,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 43.18 0)
 					(length 2.54)
 					(name "FILT–"
@@ -937,7 +940,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -22.86 -20.32 0)
 					(length 2.54)
 					(name "VA"
@@ -955,7 +958,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 22.86 -30.48 180)
 					(length 2.54)
 					(name "GNDA"
@@ -973,7 +976,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 12.7 180)
 					(length 2.54)
 					(name "-VA"
@@ -991,7 +994,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -43.18 0)
 					(length 2.54)
 					(name "FLYP_VA"
@@ -1009,7 +1012,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -38.1 0)
 					(length 2.54)
 					(name "FLYN_VA"
@@ -1027,7 +1030,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 35.56 180)
 					(length 2.54)
 					(name "HPINA"
@@ -1045,7 +1048,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 25.4 180)
 					(length 2.54)
 					(name "HPREFA"
@@ -1063,7 +1066,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 22.86 30.48 180)
 					(length 2.54)
 					(name "HPOUTA"
@@ -1081,7 +1084,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 33.02 180)
 					(length 2.54)
 					(name "HPINB"
@@ -1099,7 +1102,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 22.86 27.94 180)
 					(length 2.54)
 					(name "HPOUTB"
@@ -1117,7 +1120,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 22.86 180)
 					(length 2.54)
 					(name "HPREFB"
@@ -1135,7 +1138,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -12.7 0)
 					(length 2.54)
 					(name "VCP_FILT–"
@@ -1153,7 +1156,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 22.86 -33.02 180)
 					(length 2.54)
 					(name "GNDCP"
@@ -1171,7 +1174,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -40.64 0)
 					(length 2.54)
 					(name "FLYN_VCP"
@@ -1189,7 +1192,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -10.16 0)
 					(length 2.54)
 					(name "VCP_FILT+"
@@ -1207,7 +1210,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 22.86 20.32 180)
 					(length 2.54)
 					(name "HP_DETECT"
@@ -1225,7 +1228,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -35.56 0)
 					(length 2.54)
 					(name "FLYC_VCP"
@@ -1243,7 +1246,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -22.86 -45.72 0)
 					(length 2.54)
 					(name "FLYP_VCP"
@@ -1261,7 +1264,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -22.86 -7.62 0)
 					(length 2.54)
 					(name "VCP"
@@ -1279,7 +1282,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -22.86 -27.94 0)
 					(length 2.54)
 					(name "VP"
@@ -1297,7 +1300,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 22.86 5.08 180)
 					(length 2.54)
 					(name "~{INT}"
@@ -1315,7 +1318,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 22.86 0 180)
 					(length 2.54)
 					(name "~{RESET}"
@@ -1333,7 +1336,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 2.54 0)
 					(length 2.54)
 					(name "DSDB/LRCK2"
@@ -1351,7 +1354,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 22.86 10.16 180)
 					(length 2.54)
 					(name "ADR"
@@ -1369,7 +1372,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -22.86 -25.4 0)
 					(length 2.54)
 					(name "VL"
@@ -1387,7 +1390,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 0 0)
 					(length 2.54)
 					(name "DSDCLK/SCLK2"
@@ -1405,7 +1408,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 22.86 7.62 180)
 					(length 2.54)
 					(name "CLKOUT"
@@ -1423,7 +1426,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -22.86 33.02 0)
 					(length 2.54)
 					(name "SCLK1"
@@ -1441,7 +1444,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 22.86 -35.56 180)
 					(length 2.54)
 					(name "GNDD"
@@ -1459,7 +1462,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at -22.86 12.7 0)
 					(length 2.54)
 					(name "XTO"
@@ -1477,7 +1480,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 15.24 0)
 					(length 2.54)
 					(name "XTI/MCLK"
@@ -1495,7 +1498,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 22.86 2.54 180)
 					(length 2.54)
 					(name "LRCK1"
@@ -1513,7 +1516,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -22.86 25.4 0)
 					(length 2.54)
 					(name "SDA"
@@ -1531,7 +1534,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -22.86 5.08 0)
 					(length 2.54)
 					(name "DSDA/SDIN2"
@@ -1549,7 +1552,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 22.86 -45.72 180)
 					(length 2.54)
 					(name "EP"
@@ -1696,7 +1699,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 11.43 0)
 					(length 2.54)
 					(name "GND"
@@ -1714,7 +1717,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 8.89 0)
 					(length 2.54)
 					(name "R-"
@@ -1732,7 +1735,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 6.35 0)
 					(length 2.54)
 					(name "R-"
@@ -1750,7 +1753,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 3.81 0)
 					(length 2.54)
 					(name "R+"
@@ -1768,7 +1771,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 1.27 0)
 					(length 2.54)
 					(name "R+"
@@ -1786,7 +1789,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -1.27 0)
 					(length 2.54)
 					(name "L-"
@@ -1804,7 +1807,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -3.81 0)
 					(length 2.54)
 					(name "L+"
@@ -1822,7 +1825,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -6.35 0)
 					(length 2.54)
 					(name "L+"
@@ -1840,7 +1843,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -8.89 0)
 					(length 2.54)
 					(name "SW"
@@ -1858,7 +1861,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -11.43 0)
 					(length 2.54)
 					(name "DET"
@@ -1876,7 +1879,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 -7.62 180)
 					(length 2.54)
 					(name "ep"
@@ -1894,7 +1897,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 -10.16 180)
 					(length 2.54)
 					(name "ep"
@@ -2045,6 +2048,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 88.9 247.65)
@@ -2145,10 +2263,6 @@
 		(uuid "0da74872-a7c5-4210-8657-7d00a5b18c5f")
 	)
 	(no_connect
-		(at 88.9 191.77)
-		(uuid "16422edc-2765-4c9d-9e85-c8fef03e3446")
-	)
-	(no_connect
 		(at 43.18 74.93)
 		(uuid "18aeddec-12c3-4878-ba8c-37d28ca87fe4")
 	)
@@ -2159,6 +2273,10 @@
 	(no_connect
 		(at 259.08 74.93)
 		(uuid "34fef3ec-fe29-404b-89fa-cd7f426a577c")
+	)
+	(no_connect
+		(at 304.8 80.01)
+		(uuid "35242bb2-36c3-4409-bd0f-4d463ecaa21a")
 	)
 	(no_connect
 		(at 259.08 77.47)
@@ -2193,12 +2311,16 @@
 		(uuid "4fbf3b36-d622-4056-a1fa-f452b5a0dbe4")
 	)
 	(no_connect
-		(at 304.8 52.07)
-		(uuid "5616db0a-a7e3-4ff7-8a75-ac1e57541dc3")
+		(at 88.9 219.71)
+		(uuid "50af7b08-9a35-4f05-803e-38d2504200db")
 	)
 	(no_connect
 		(at 43.18 204.47)
 		(uuid "59f064a8-53eb-433b-bf47-703109baa9d1")
+	)
+	(no_connect
+		(at 88.9 80.01)
+		(uuid "71e6f25d-2746-45c4-83b6-d43684f45e2a")
 	)
 	(no_connect
 		(at 43.18 77.47)
@@ -2211,10 +2333,6 @@
 	(no_connect
 		(at 88.9 181.61)
 		(uuid "850dbf4c-41ea-4583-8922-889df2786fa0")
-	)
-	(no_connect
-		(at 88.9 52.07)
-		(uuid "9ae8ef10-6737-4fad-a9f2-370cc0a20de2")
 	)
 	(no_connect
 		(at 304.8 72.39)
@@ -4838,7 +4956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
 			(at 312.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5044,83 +5162,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 88.9 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "258cf239-99b2-4866-87d7-ce5ff2119bd1")
-		(property "Reference" "#PWR0100"
-			(at 95.25 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 80.01 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9291a12e-229f-4310-97e5-83b5bd364a06")
-		)
-		(instances
-			(project "lyra"
-				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
-					(reference "#PWR0100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 30.48 252.73 270)
 		(mirror x)
@@ -5197,83 +5238,6 @@
 			(project "lyra"
 				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
 					(reference "C1614")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 88.9 219.71 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29bf772c-b79d-40d4-8524-419a4d5962bb")
-		(property "Reference" "#PWR0310"
-			(at 95.25 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 219.71 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d9ccec6-5d77-49b6-8d83-08d2c980300d")
-		)
-		(instances
-			(project "lyra"
-				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
-					(reference "#PWR0310")
 					(unit 1)
 				)
 			)
@@ -7762,83 +7726,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 304.8 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "894c9fac-4a4e-4f62-a040-6ae4894e27fe")
-		(property "Reference" "#PWR0210"
-			(at 311.15 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 308.61 80.01 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 304.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 304.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 313.69 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ba32c8a-7527-4d5a-9935-544c9882a898")
-		)
-		(instances
-			(project "lyra"
-				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
-					(reference "#PWR0210")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 246.38 123.19 270)
 		(mirror x)
@@ -8974,7 +8861,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 96.2152 0)
 			(hide yes)
 			(show_name no)
@@ -9055,7 +8942,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 242.57 96.2152 0)
 			(hide yes)
 			(show_name no)
@@ -9136,7 +9023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 243.5352 0)
 			(hide yes)
 			(show_name no)
@@ -9894,6 +9781,82 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 304.8 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ceb7b0ac-5cd2-4148-96da-463a43eebd67")
+		(property "Reference" "#PWR0492"
+			(at 304.8 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 304.8 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4907641-c06e-4d04-b3a4-c28580d5240b")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
+					(reference "#PWR0492")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 24.13 107.95 270)
 		(unit 1)
 		(body_style 1)
@@ -10212,6 +10175,82 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 88.9 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da71fba6-80da-4a26-81da-b219fe864ba5")
+		(property "Reference" "#PWR0491"
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a978c4a0-9a76-44ff-85a7-88631bb7a60e")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
+					(reference "#PWR0491")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 100.33 64.77 270)
 		(mirror x)
@@ -10458,6 +10497,82 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 88.9 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2996c21-3bbb-44c4-9d78-1632da9ca96c")
+		(property "Reference" "#PWR0493"
+			(at 88.9 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2900e9dc-d3b4-489e-ba72-b541857ac8d3")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
+					(reference "#PWR0493")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 30.48 100.33 270)
 		(mirror x)
@@ -10491,7 +10606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 99.3648 0)
 			(hide yes)
 			(show_name no)
@@ -10972,7 +11087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 239.0648 0)
 			(hide yes)
 			(show_name no)
@@ -11053,7 +11168,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 242.57 103.8352 0)
 			(hide yes)
 			(show_name no)
@@ -11135,7 +11250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 242.57 99.3648 0)
 			(hide yes)
 			(show_name no)
@@ -11194,7 +11309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5f4612f-04e7-488a-9448-af94a10be62f")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0400"
 			(at 95.25 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11254,7 +11369,7 @@
 		(instances
 			(project "lyra"
 				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
-					(reference "#PWR0101")
+					(reference "#PWR0400")
 					(unit 1)
 				)
 			)
@@ -11447,7 +11562,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 235.9152 0)
 			(hide yes)
 			(show_name no)
@@ -11490,6 +11605,82 @@
 			(project "lyra"
 				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
 					(reference "C1603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 43.18 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc36e621-73e8-47f7-8a7d-61b7e829fc05")
+		(property "Reference" "#FLG08"
+			(at 43.18 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 43.18 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38a9be8b-8c01-49f0-acd2-1fe379f0642b")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/df3a04ed-810c-4834-b96c-7ceb9e5fa5f3"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -11763,7 +11954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 26.67 103.8352 0)
 			(hide yes)
 			(show_name no)

@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "17934dc2-1abb-4f3c-8e27-c2922f2cef20")
 	(paper "A4")
+	(title_block
+		(title "3.3 V Power Supply")
+	)
 	(lib_symbols
 		(symbol "PCM_Capacitor_US_AKL:C_0603"
 			(body_styles demorgan)
@@ -1340,7 +1343,7 @@
 			(symbol "SRP4020TA-1R5M_0_1"
 				(arc
 					(start -4.06 0.01)
-					(mid -3.035 1.0102)
+					(mid -3.035 1.02)
 					(end -2.03 -0.01)
 					(stroke
 						(width 0)
@@ -1352,7 +1355,7 @@
 				)
 				(arc
 					(start -2.03 0.01)
-					(mid -1.005 1.0102)
+					(mid -1.005 1.02)
 					(end 0 -0.01)
 					(stroke
 						(width 0)
@@ -1364,7 +1367,7 @@
 				)
 				(arc
 					(start 0 0.01)
-					(mid 1.0249 1.0101)
+					(mid 1.025 1.02)
 					(end 2.03 -0.01)
 					(stroke
 						(width 0)
@@ -1376,7 +1379,7 @@
 				)
 				(arc
 					(start 2.03 0.01)
-					(mid 3.0549 1.0101)
+					(mid 3.055 1.02)
 					(end 4.06 -0.01)
 					(stroke
 						(width 0)
@@ -1386,7 +1389,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 1.27)
 					(name "1"
@@ -1404,7 +1407,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 1.27)
 					(name "2"
@@ -1574,7 +1577,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 5.08)
 					(name "1"
@@ -1592,7 +1595,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -2.54 0)
 					(length 5.08)
 					(name "2"
@@ -1610,7 +1613,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 0 180)
 					(length 5.08)
 					(name "3"
@@ -1757,7 +1760,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -13.97 7.62 0)
 					(length 2.54)
 					(name "PS/SYNC"
@@ -1775,7 +1778,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at -13.97 5.08 0)
 					(length 2.54)
 					(name "PG"
@@ -1793,7 +1796,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -13.97 2.54 0)
 					(length 2.54)
 					(name "Vaux"
@@ -1811,7 +1814,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -13.97 0 0)
 					(length 2.54)
 					(name "GND"
@@ -1829,7 +1832,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -13.97 -2.54 0)
 					(length 2.54)
 					(name "FB"
@@ -1847,7 +1850,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -13.97 -5.08 0)
 					(length 2.54)
 					(name "FB2"
@@ -1865,7 +1868,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at -13.97 -7.62 0)
 					(length 2.54)
 					(name "Vout"
@@ -1883,7 +1886,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 13.97 -7.62 180)
 					(length 2.54)
 					(name "L2"
@@ -1901,7 +1904,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 13.97 -5.08 180)
 					(length 2.54)
 					(name "PGND"
@@ -1919,7 +1922,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 13.97 -2.54 180)
 					(length 2.54)
 					(name "L1"
@@ -1937,7 +1940,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 13.97 0 180)
 					(length 2.54)
 					(name "Vin"
@@ -1955,7 +1958,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 13.97 5.08 180)
 					(length 2.54)
 					(name "EN"
@@ -1973,7 +1976,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 13.97 7.62 180)
 					(length 2.54)
 					(name "Vsel"
@@ -1989,6 +1992,121 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -3422,7 +3540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 41.91 41.6052 0)
 			(hide yes)
 			(show_name no)
@@ -4086,7 +4204,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 87.3252 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4480,7 +4598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 55.88 70.8152 0)
 			(hide yes)
 			(show_name no)
@@ -4718,7 +4836,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 103.1748 34.29 0)
 			(hide yes)
 			(show_name no)

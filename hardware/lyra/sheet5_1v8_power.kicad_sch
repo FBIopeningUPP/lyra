@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "4dcbe7fa-d03e-4314-9c99-737f860f03b4")
 	(paper "A4")
+	(title_block
+		(title "1.8 V Power Supply")
+	)
 	(lib_symbols
 		(symbol "Device:FerriteBead_Small"
 			(pin_numbers
@@ -568,7 +571,7 @@
 					)
 				)
 			)
-			(property "Value" "TPS7A20xxxDBV"
+			(property "Value" "TPS7A2018PDBVR"
 				(at 6.35 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1148,7 +1151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 90.17 67.6148 0)
 			(hide yes)
 			(show_name no)
@@ -1534,7 +1537,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS7A20xxxDBV"
+		(property "Value" "TPS7A2018PDBVR"
 			(at 69.85 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2174,7 +2177,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS7A20xxxDBV"
+		(property "Value" "TPS7A2018PDBVR"
 			(at 69.85 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2672,7 +2675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 90.17 91.7448 0)
 			(hide yes)
 			(show_name no)
@@ -2753,7 +2756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 90.17 43.4848 0)
 			(hide yes)
 			(show_name no)
@@ -3142,7 +3145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 121.6152 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3212,7 +3215,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS7A20xxxDBV"
+		(property "Value" "TPS7A2018PDBVR"
 			(at 69.85 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)

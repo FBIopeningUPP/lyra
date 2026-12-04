@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "812342c4-2530-4175-90f4-c7da24d5b14d")
 	(paper "A4")
+	(title_block
+		(title "Bluetooth Module and Host Interface")
+	)
 	(lib_symbols
 		(symbol "PCM_Capacitor_US_AKL:C_0603"
 			(body_styles demorgan)
@@ -4306,7 +4309,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 32.7152 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4852,7 +4855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 42.8752 111.76 0)
 			(hide yes)
 			(show_name no)

@@ -40,9 +40,9 @@
 	(fp_line (start -9.60 1.80) (end -7.10 1.80) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -7.10 1.80) (end -7.10 3.00) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -7.10 3.00) (end 7.40 3.00) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/../../libs/lyra.3dshapes/AUDIO-SMD_SJ-3523-SMT-TR.wrl"
+	(model "${KIPRJMOD}/../../libs/lyra.3dshapes/AUDIO-SMD_SJ-3523-SMT-TR.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
+		(rotate (xyz 0 0 90))
 	)
 )

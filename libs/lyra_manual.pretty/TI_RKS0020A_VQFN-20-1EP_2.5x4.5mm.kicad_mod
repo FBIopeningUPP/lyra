@@ -31,4 +31,9 @@
   (pad "21" smd roundrect (at 0.000 0.000) (size 1.000 3.000) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.2083))
   (pad "" smd roundrect (at 0.000 -0.760) (size 0.950 1.310) (layers "F.Paste") (roundrect_rratio 0.2083))
   (pad "" smd roundrect (at 0.000 0.760) (size 0.950 1.310) (layers "F.Paste") (roundrect_rratio 0.2083))
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WQFN-20-1EP_2.5x4.5mm_P0.5mm_EP1x2.9mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

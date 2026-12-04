@@ -66,7 +66,7 @@
 	(fp_line (start 2.50 -2.50) (end 2.50 2.50) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.50 2.50) (end -2.50 2.50) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -2.50 2.50) (end -2.50 -2.50) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/../../libs/lyra.3dshapes/TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5.wrl"
+	(model "${KIPRJMOD}/../../libs/lyra.3dshapes/TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

@@ -4,7 +4,133 @@
 	(generator_version "10.0")
 	(uuid "fc731b95-365c-4a20-8825-54ccfbf4fd16")
 	(paper "A4")
+	(title_block
+		(title "RP2350 Core and Clock")
+	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Crystal_GND24_Small"
 			(pin_names
 				(offset 1.016)
@@ -625,7 +751,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
+			(property "Footprint" "lyra_ic:RP2350A_QFN60"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2943,6 +3069,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 82.55 172.72)
@@ -3566,6 +3807,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 44.45) (xy 227.33 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a4a0db-47a0-4cf0-91ff-4b42c34ed78c")
+	)
+	(wire
+		(pts
 			(xy 82.55 168.91) (xy 82.55 172.72)
 		)
 		(stroke
@@ -3706,6 +3957,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 44.45) (xy 215.9 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daf0e614-55fc-4346-838c-c8fbae09f313")
+	)
+	(wire
+		(pts
 			(xy 85.09 38.1) (xy 90.17 38.1)
 		)
 		(stroke
@@ -3753,6 +4014,16 @@
 			(type default)
 		)
 		(uuid "f005ed6e-d3e3-412c-be09-18dc545a7908")
+	)
+	(wire
+		(pts
+			(xy 261.62 44.45) (xy 261.62 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a5f5ed-acc2-444f-8413-7481b7051cd1")
 	)
 	(wire
 		(pts
@@ -3804,26 +4075,6 @@
 		)
 		(uuid "1805130c-d1bc-46a3-8206-6566c673852d")
 	)
-	(label "BTN_MODE"
-		(at 113.03 118.11 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d48ec0a-f7cd-4bf6-97f9-a5e6ebf0721b")
-	)
-	(label "LCD_DC_M"
-		(at 113.03 92.71 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "1dc7318b-958f-4db3-8176-321cd2a75d45")
-	)
 	(label "FLASH_CS"
 		(at 62.23 92.71 180)
 		(effects
@@ -3864,16 +4115,6 @@
 		)
 		(uuid "2f83d33c-1879-4858-8dbb-cef7c43c3bb4")
 	)
-	(label "LCD_CS_M"
-		(at 113.03 102.87 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "3cd0ccfb-69ba-4233-884e-9c6e72a3fdcf")
-	)
 	(label "FLASH_CLK"
 		(at 62.23 95.25 180)
 		(effects
@@ -3894,17 +4135,7 @@
 		)
 		(uuid "50d8e8f5-7850-402d-a89d-143cefa5e1b3")
 	)
-	(label "BTN_PLUS"
-		(at 113.03 110.49 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d5da3a0-1aea-409e-8f7b-f376c35969cf")
-	)
-	(label "XTAL_OUT"
+	(label "XTAL_DRV"
 		(at 57.15 123.19 0)
 		(effects
 			(font
@@ -3964,16 +4195,6 @@
 		)
 		(uuid "72210477-c486-4bd8-95fd-d3ec4aa32c99")
 	)
-	(label "SD_SCK_M"
-		(at 113.03 85.09 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d465d40-592e-41c7-864c-c74122be08b0")
-	)
 	(label "MCU_RUN"
 		(at 26.67 185.42 180)
 		(effects
@@ -3984,15 +4205,25 @@
 		)
 		(uuid "88ab2f91-c386-44c8-82ec-1253ca918359")
 	)
-	(label "BTN_PLAY"
-		(at 113.03 115.57 0)
+	(label "SWDIO"
+		(at 227.33 46.99 90)
 		(effects
 			(font
-				(size 0.762 0.762)
+				(size 0.889 0.889)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "8f384a89-7480-4c61-bf48-0c71434bfeaa")
+		(uuid "8994fc3c-fda9-4b2d-b5eb-21af2888cc2c")
+	)
+	(label "SWCLK"
+		(at 215.9 46.99 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left)
+		)
+		(uuid "8a3a3a94-c4e8-4a78-9838-6ba4d952de67")
 	)
 	(label "FLASH_IO2"
 		(at 86.36 182.88 180)
@@ -4003,26 +4234,6 @@
 			(justify right bottom)
 		)
 		(uuid "906418bc-ca0a-4cce-b4e3-1d4fb16cfcba")
-	)
-	(label "LCD_SCK_M"
-		(at 113.03 105.41 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "a0de5d1f-b8ab-4ae4-8087-b55c4d21da2c")
-	)
-	(label "BL_PWM"
-		(at 113.03 90.17 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "ad4a1dae-804e-408e-aa36-2e912ca616d9")
 	)
 	(label "FLASH_IO1"
 		(at 62.23 100.33 180)
@@ -4043,16 +4254,6 @@
 			(justify right bottom)
 		)
 		(uuid "b0c1b6a1-52c0-46fe-a00a-f6820aebbfef")
-	)
-	(label "LCD_MOSI_M"
-		(at 113.03 107.95 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "b3a05d67-42d5-4ffc-8a4f-ee84bdc439d5")
 	)
 	(label "BOOT_SW"
 		(at 71.12 172.72 180)
@@ -4094,26 +4295,6 @@
 		)
 		(uuid "c689abaa-ed06-4b5a-99a0-b830dc6a6676")
 	)
-	(label "LCD_RST_M"
-		(at 113.03 100.33 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7d674e9-482a-49e6-a997-92c3bc1e767d")
-	)
-	(label "SD_CS"
-		(at 113.03 82.55 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9f6fe13-07da-4b42-9474-7fb32b527534")
-	)
 	(label "XTAL_IN"
 		(at 30.48 163.83 180)
 		(effects
@@ -4144,16 +4325,6 @@
 		)
 		(uuid "d355daad-a207-4b64-bc93-ea6f4710ff06")
 	)
-	(label "SD_MISO_M"
-		(at 113.03 80.01 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "d8fa15a9-cbc6-4419-aa13-dc0658420dcd")
-	)
 	(label "MCU_RUN"
 		(at 55.88 74.93 0)
 		(effects
@@ -4163,26 +4334,6 @@
 			(justify left bottom)
 		)
 		(uuid "dfdd3919-5b10-4860-8ff8-945f4f5560fc")
-	)
-	(label "SD_MOSI_M"
-		(at 113.03 87.63 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4b70719-3beb-4fd5-92ee-ef394f8065ec")
-	)
-	(label "BTN_MINUS"
-		(at 113.03 113.03 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8540ed4-f467-42f1-8197-3f034f59b906")
 	)
 	(label "FLASH_IO3"
 		(at 86.36 185.42 180)
@@ -4246,6 +4397,28 @@
 		)
 		(uuid "1cef908d-74b1-4c2e-8987-e6cd4e2de18a")
 	)
+	(hierarchical_label "BTN_MODE"
+		(shape bidirectional)
+		(at 113.03 118.11 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d48ec0a-f7cd-4bf6-97f9-a5e6ebf0721b")
+	)
+	(hierarchical_label "LCD_DC_M"
+		(shape bidirectional)
+		(at 113.03 92.71 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "1dc7318b-958f-4db3-8176-321cd2a75d45")
+	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
 		(at 113.03 95.25 0)
@@ -4300,6 +4473,17 @@
 			(justify left bottom)
 		)
 		(uuid "3a1e3212-1eb7-4245-b5c2-ff14720c2cc9")
+	)
+	(hierarchical_label "LCD_CS_M"
+		(shape bidirectional)
+		(at 113.03 102.87 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cd0ccfb-69ba-4233-884e-9c6e72a3fdcf")
 	)
 	(hierarchical_label "3V3"
 		(shape bidirectional)
@@ -4367,6 +4551,17 @@
 		)
 		(uuid "5c071474-54c0-4844-b5d9-8affb0e010d0")
 	)
+	(hierarchical_label "BTN_PLUS"
+		(shape bidirectional)
+		(at 113.03 110.49 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d5da3a0-1aea-409e-8f7b-f376c35969cf")
+	)
 	(hierarchical_label "MCLK_M"
 		(shape bidirectional)
 		(at 113.03 135.89 0)
@@ -4411,6 +4606,50 @@
 		)
 		(uuid "7739ddde-565c-404d-a75a-b4fac2388a44")
 	)
+	(hierarchical_label "SD_SCK_M"
+		(shape bidirectional)
+		(at 113.03 85.09 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d465d40-592e-41c7-864c-c74122be08b0")
+	)
+	(hierarchical_label "BTN_PLAY"
+		(shape bidirectional)
+		(at 113.03 115.57 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f384a89-7480-4c61-bf48-0c71434bfeaa")
+	)
+	(hierarchical_label "LCD_SCK_M"
+		(shape bidirectional)
+		(at 113.03 105.41 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0de5d1f-b8ab-4ae4-8087-b55c4d21da2c")
+	)
+	(hierarchical_label "BL_PWM"
+		(shape bidirectional)
+		(at 113.03 90.17 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad4a1dae-804e-408e-aa36-2e912ca616d9")
+	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
 		(at 62.23 85.09 180)
@@ -4432,6 +4671,17 @@
 			(justify left bottom)
 		)
 		(uuid "aea1978e-9f7b-4397-b4b8-63863a904ad5")
+	)
+	(hierarchical_label "LCD_MOSI_M"
+		(shape bidirectional)
+		(at 113.03 107.95 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3a05d67-42d5-4ffc-8a4f-ee84bdc439d5")
 	)
 	(hierarchical_label "BT_PCM_IN_M"
 		(shape bidirectional)
@@ -4477,6 +4727,28 @@
 		)
 		(uuid "c5bb15ba-d790-4fe2-bb39-55fb0a1d036f")
 	)
+	(hierarchical_label "LCD_RST_M"
+		(shape bidirectional)
+		(at 113.03 100.33 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7d674e9-482a-49e6-a997-92c3bc1e767d")
+	)
+	(hierarchical_label "SD_CS"
+		(shape bidirectional)
+		(at 113.03 82.55 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9f6fe13-07da-4b42-9474-7fb32b527534")
+	)
 	(hierarchical_label "BT_UART_RX_M"
 		(shape bidirectional)
 		(at 113.03 62.23 0)
@@ -4499,6 +4771,28 @@
 		)
 		(uuid "d6433832-35f1-402b-8bed-ecaa90be4dac")
 	)
+	(hierarchical_label "SD_MISO_M"
+		(shape bidirectional)
+		(at 113.03 80.01 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8fa15a9-cbc6-4419-aa13-dc0658420dcd")
+	)
+	(hierarchical_label "SD_MOSI_M"
+		(shape bidirectional)
+		(at 113.03 87.63 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4b70719-3beb-4fd5-92ee-ef394f8065ec")
+	)
 	(hierarchical_label "3V3"
 		(shape bidirectional)
 		(at 85.09 52.07 90)
@@ -4509,6 +4803,17 @@
 			(justify left bottom)
 		)
 		(uuid "e663d1da-c200-4c68-9988-e9f8bb898866")
+	)
+	(hierarchical_label "BTN_MINUS"
+		(shape bidirectional)
+		(at 113.03 113.03 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8540ed4-f467-42f1-8197-3f034f59b906")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
@@ -4554,7 +4859,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.1352 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4743,7 +5048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 43.18 162.8648 0)
 			(hide yes)
 			(show_name no)
@@ -4786,6 +5091,233 @@
 			(project "lyra"
 				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
 					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 261.62 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b9fec97-78fe-46d1-b3e1-34fb081fdb0e")
+		(property "Reference" "#PWR_TP_TP305"
+			(at 261.62 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 261.62 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f532c22-c770-43ca-879a-295a0bbdb149")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "#PWR_TP_TP305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 77.47 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fecf88a-30a3-4994-980e-baf30d1a120a")
+		(property "Reference" "#FLG06"
+			(at 77.47 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 77.47 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 77.47 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1f24894-d069-4d46-91ba-e2eee3b6f181")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 215.9 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "152ad7ac-061e-4a24-9343-910a0f0d0a7b")
+		(property "Reference" "TP301"
+			(at 215.9 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Value" "SWCLK"
+			(at 215.9 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 215.9 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c27738f-69f9-472a-b923-fa845318bba2")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "TP301")
 					(unit 1)
 				)
 			)
@@ -4978,7 +5510,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 86.0552 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5027,6 +5559,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 69.85 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2295c2ac-bb50-464e-ac1a-d7596f75fe53")
+		(property "Reference" "#FLG05"
+			(at 69.85 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 69.85 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdcd4f3c-b017-4d67-9f78-16c37130304d")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 95.25 34.29 0)
 		(unit 1)
@@ -5059,7 +5667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 96.2152 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5338,6 +5946,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 227.33 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42636209-0078-4a06-9a9e-afa656956bce")
+		(property "Reference" "TP302"
+			(at 227.33 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Value" "SWDIO"
+			(at 227.33 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 227.33 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2178b2b2-3669-48ce-80d8-054f7505c787")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "TP302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 162.56 179.07 90)
 		(unit 1)
@@ -5526,7 +6209,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 59.3852 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5761,7 +6444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 83.5152 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6079,7 +6762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 75.8952 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6160,7 +6843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 111.4552 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6485,7 +7168,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 111.4552 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6566,7 +7249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 116.5352 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +7407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 97.4852 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6806,7 +7489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
+		(property "Footprint" "lyra_ic:RP2350A_QFN60"
 			(at 87.63 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7086,7 +7769,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 101.2952 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7244,7 +7927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 106.3752 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7748,7 +8431,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 52.07 112.0648 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8753,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 64.4652 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8196,6 +8879,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 100.33 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd8f3e7b-0174-44b6-9317-9b8a1764f729")
+		(property "Reference" "#FLG04"
+			(at 100.33 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 100.33 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab571a5d-52da-4886-af22-04a1f2246211")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_Capacitor_US_AKL:C_0603")
 		(at 105.41 34.29 0)
 		(unit 1)
@@ -8228,7 +8987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 106.3752 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8350,6 +9109,81 @@
 			(project "lyra"
 				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 261.62 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea94db2b-47f9-4d05-a881-6397cdff6a4a")
+		(property "Reference" "TP305"
+			(at 261.62 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 261.62 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 261.62 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b07f598-9e44-4c1f-92b7-795d370a5b34")
+		)
+		(instances
+			(project "lyra"
+				(path "/8afc51f4-3b7f-462d-ae3e-adbcdf73c9de/6ff3f124-ef70-42d6-ba4e-65d202454f78"
+					(reference "TP305")
 					(unit 1)
 				)
 			)

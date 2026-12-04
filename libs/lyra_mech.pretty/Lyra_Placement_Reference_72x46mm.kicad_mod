@@ -1,67 +1,837 @@
-(footprint "Lyra_Placement_Reference_72x46mm" (version 20240108) (generator pcbnew) (layer "F.Cu")
-  (descr "Lyra 72x46mm mechanical placement reference: visual envelopes only, no pads")
-  (attr exclude_from_pos_files exclude_from_bom)
-  (fp_text reference "MECH**" (at 36 -2) (layer "Dwgs.User") (effects (font (size 1 1) (thickness .15))))
-  (fp_text value "Lyra_Placement_Reference_72x46mm" (at 36 48) (layer "Dwgs.User") hide (effects (font (size 1 1) (thickness .15))))
-  (fp_rect (start 0 0) (end 72.000 46.000) (stroke (width .05) (type default)) (fill none) (layer "Edge.Cuts"))
-  (fp_rect (start 0 17.5) (end 8.000 26.500) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "USB-C" (at 4.000 22.000 0) (layer "Dwgs.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 51.5 4) (end 72.000 12.300) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "4.4 mm" (at 61.750 8.150 0) (layer "Dwgs.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 57.5 18) (end 72.000 27.000) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "3.5 mm" (at 64.750 22.500 0) (layer "Dwgs.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 16 9) (end 47.000 26.600) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "TFT" (at 31.500 17.800 0) (layer "Dwgs.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 29 28.5) (end 35.000 31.500) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "FPC" (at 32.000 30.000 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 17.9 36.4) (end 22.100 39.600) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "−" (at 20.000 38.000 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 26.9 36.4) (end 31.100 39.600) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "PLAY" (at 29.000 38.000 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 35.9 36.4) (end 40.100 39.600) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "MODE" (at 38.000 38.000 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 44.9 36.4) (end 49.100 39.600) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "+" (at 47.000 38.000 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 6.5 43) (end 14.000 46.000) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "slide" (at 10.250 44.500 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 52 31) (end 67.000 46.000) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "microSD" (at 59.500 38.500 0) (layer "Dwgs.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 3 32) (end 7.200 35.200) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "BOOT" (at 5.100 33.600 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 3 37) (end 7.200 40.200) (stroke (width .15) (type default)) (fill none) (layer "Dwgs.User"))
-  (fp_text user "RESET" (at 5.100 38.600 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 0 1) (end 22.200 12.800) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "IDC777" (at 11.100 6.900 0) (layer "Eco1.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 24 20) (end 31.000 27.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "RP2350" (at 27.500 23.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 25 11) (end 30.300 16.300) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "flash" (at 27.650 13.650 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 43 4) (end 48.000 9.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "L DAC" (at 45.500 6.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 43 14) (end 48.000 19.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "R DAC" (at 45.500 16.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 50.5 20) (end 55.500 25.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "SE DAC" (at 53.000 22.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 34 18) (end 36.600 19.800) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "I2S" (at 35.300 18.900 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 32 10) (end 35.000 13.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "CLK" (at 33.500 11.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 35 23) (end 38.000 26.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "I2C" (at 36.500 24.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 10 26) (end 13.000 29.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "charger" (at 11.500 27.500 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 15 28) (end 18.000 30.500) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "buck" (at 16.500 29.250 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 19 28) (end 23.500 32.100) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "Inductor" (at 21.250 30.050 0) (layer "Eco1.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_rect (start 35 29) (end 48.000 34.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "LDO zone" (at 41.500 31.500 0) (layer "Eco1.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 8 37) (end 16.000 42.000) (stroke (width .15) (type default)) (fill none) (layer "Eco1.User"))
-  (fp_text user "battery" (at 12.000 39.500 0) (layer "Eco1.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 0 0) (end 12.000 14.000) (stroke (width .15) (type default)) (fill none) (layer "Eco2.User"))
-  (fp_text user "RF keepout reserve" (at 6.000 7.000 0) (layer "Eco2.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_rect (start 9 15) (end 57.000 45.000) (stroke (width .15) (type default)) (fill none) (layer "Eco2.User"))
-  (fp_text user "Battery 48×30, elevated" (at 33.000 44.000 0) (layer "Eco2.User") (effects (font (size .85 .85) (thickness .12))))
-  (fp_text user "ORIGIN (0,0)" (at 4.000 0.800 0) (layer "Dwgs.User") (effects (font (size .65 .65) (thickness .12))))
-  (fp_text user "72 x 46 mm / FRONT PROJECTION" (at 36.000 1.000 0) (layer "Dwgs.User") (effects (font (size .9 .9) (thickness .12))))
+(footprint "Lyra_Placement_Reference_72x46mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Lyra 72x46mm mechanical placement reference: visual envelopes only, no pads")
+	(property "Reference" "MECH**"
+		(at 36 -2 0)
+		(layer "Dwgs.User")
+		(uuid "bf418228-42e5-47f8-8f55-43c7310a474b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Lyra_Placement_Reference_72x46mm"
+		(at 36 48 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "a8870407-7193-4515-8474-23ec83ce2eb5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a5ecf82-a22f-4951-9a91-582c3dcce03e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f2980bf-7b61-4766-9bb7-9290f00c6593")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 35.525 31.475)
+		(end 35.525 28.525)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "66ff233b-0725-45a3-b9bb-a37052cab1d8")
+	)
+	(fp_line
+		(start 28.475 28.525)
+		(end 28.5 26.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e0d3a049-0fa4-44c5-9fc8-e55e6ca1e094")
+	)
+	(fp_line
+		(start 28.475 28.525)
+		(end 28.5 31.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "fe1edfa6-c5a1-449a-bed8-7b7a39f0ee97")
+	)
+	(fp_line
+		(start 28.475 28.525)
+		(end 29.37 28.45)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "4af89ca1-c1c6-44b5-87dd-ca29a995d6be")
+	)
+	(fp_line
+		(start 28.475 31.475)
+		(end 35.525 31.475)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6ff73902-1c9a-4598-8db5-a60e832de7c6")
+	)
+	(fp_line
+		(start 30 28.45)
+		(end 34 28.45)
+		(stroke
+			(width 0.08)
+			(type dash)
+		)
+		(layer "Dwgs.User")
+		(uuid "c0dddec2-1901-41bd-8591-93f1ef822956")
+	)
+	(fp_line
+		(start 33.75 29.5)
+		(end 33.75 30.5)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6c9aba32-e270-4d33-9fa5-07c65da36752")
+	)
+	(fp_line
+		(start 34.63 28.45)
+		(end 35.525 28.525)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5410e8fb-c745-4112-aabc-a74602bea905")
+	)
+	(fp_line
+		(start 35.5 26.75)
+		(end 35.525 28.525)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "04bf1784-96fd-432a-ae7b-2dd80e06c658")
+	)
+	(fp_line
+		(start 35.5 31.75)
+		(end 35.525 28.525)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5221e5ee-e3cb-4e54-8f3a-29eaebd25bb8")
+	)
+	(fp_rect
+		(start -1.345 17.265)
+		(end 9.345 26.735)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "039d8021-4857-4bdd-9722-66c8b1033cb5")
+	)
+	(fp_rect
+		(start 2.225 31.725)
+		(end 7.975 35.475)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "06cd19e4-98e6-43d8-802d-f4944bf5477c")
+	)
+	(fp_rect
+		(start 2.225 36.725)
+		(end 7.975 40.475)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "c9f84a45-1a2d-4469-8fb4-ec20dd71c1eb")
+	)
+	(fp_rect
+		(start 6.625 42.425)
+		(end 13.375 46.575)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "0b52e819-a375-4f16-805e-ea8c4b88b148")
+	)
+	(fp_rect
+		(start 16 9)
+		(end 47 26.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "2e71bdb9-8a22-42ff-9738-9080a9d045d2")
+	)
+	(fp_rect
+		(start 16.625 35.925)
+		(end 23.375 40.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "086669f4-c1b7-4ece-bf45-264dc3593f2d")
+	)
+	(fp_rect
+		(start 25.625 35.925)
+		(end 32.375 40.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "acf37d30-d191-4c2d-8e9e-c15d0bc4b912")
+	)
+	(fp_rect
+		(start 34.625 35.925)
+		(end 41.375 40.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "017055b0-1e72-47c4-b52e-d76d8b5c3b36")
+	)
+	(fp_rect
+		(start 43.625 35.925)
+		(end 50.375 40.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "7d5ce6c2-62a8-4b2b-874d-d97fbf580eb5")
+	)
+	(fp_rect
+		(start 51.16 3.375)
+		(end 72.34 12.925)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "20d681da-ce90-4a8f-aca3-7abdfbf78a14")
+	)
+	(fp_rect
+		(start 52.635 31.95)
+		(end 66.365 45.05)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "31d935b2-5c1a-4d7e-a7e3-18d961ac6014")
+	)
+	(fp_rect
+		(start 59.125 13.475)
+		(end 70.375 31.525)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "b4e76b9f-c61c-4d01-a9ac-637f07e34aba")
+	)
+	(fp_rect
+		(start 0 1)
+		(end 22.2 12.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "bdceefea-682c-4266-b658-0361e8b98d48")
+	)
+	(fp_rect
+		(start 7.375 34.375)
+		(end 16.625 44.625)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "2974c263-dd30-48de-afdd-73d906ddfc81")
+	)
+	(fp_rect
+		(start 10 26)
+		(end 13 29)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "d804efd2-11d0-4bb8-9464-fb751449429a")
+	)
+	(fp_rect
+		(start 15 28)
+		(end 18 30.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "419fecea-9ee4-44a0-a9c1-df0dfa46a726")
+	)
+	(fp_rect
+		(start 19 28)
+		(end 23.5 32.1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "33fd2ba3-bcdf-4bef-aeb5-6b104532a2d2")
+	)
+	(fp_rect
+		(start 23.875 19.875)
+		(end 31.125 27.125)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "7b75d982-06cf-4b0b-aabc-32fde61dc557")
+	)
+	(fp_rect
+		(start 25.345 11.345)
+		(end 29.655 15.655)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "c1702879-e96e-48c2-a748-0b1ef29ab95d")
+	)
+	(fp_rect
+		(start 32 10)
+		(end 35 13)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "91e89f96-7bf8-48f5-aac7-9b99181d50ce")
+	)
+	(fp_rect
+		(start 34 18)
+		(end 36.6 19.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "6d971297-1c4e-4683-8233-954c57328f72")
+	)
+	(fp_rect
+		(start 35 23)
+		(end 38 26)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "54a9020c-8128-4477-b6c1-abdeaae47901")
+	)
+	(fp_rect
+		(start 35 29)
+		(end 48 34)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "8d796210-2094-4a25-b3d7-ecafdf763830")
+	)
+	(fp_rect
+		(start 42.975 3.975)
+		(end 48.025 9.025)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "76291e4c-b2f7-4613-9121-f4cfb6b9705c")
+	)
+	(fp_rect
+		(start 42.975 13.975)
+		(end 48.025 19.025)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "5d4e9277-4a6b-45d1-83ba-d481df0ac069")
+	)
+	(fp_rect
+		(start 50.475 19.975)
+		(end 55.525 25.025)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco1.User")
+		(uuid "7a741c4c-5938-4e40-a9e7-e20119ac9953")
+	)
+	(fp_rect
+		(start 0 0)
+		(end 12 14)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco2.User")
+		(uuid "f10f648c-9675-47ee-b501-8f86cf241839")
+	)
+	(fp_rect
+		(start 9 15)
+		(end 57 45)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Eco2.User")
+		(uuid "b9b06421-3953-4d69-9492-db6c24f2306d")
+	)
+	(fp_rect
+		(start 0 0)
+		(end 72 46)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "9cce4d40-04c9-475d-ba2f-70dc5108d1ac")
+	)
+	(fp_text user "ORIGIN (0,0)"
+		(at 4 0.8 0)
+		(layer "Dwgs.User")
+		(uuid "b3b8b67d-c6bd-4d92-91a5-fe71448be6f4")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "USB-C"
+		(at 4 22 0)
+		(layer "Dwgs.User")
+		(uuid "6bc7693f-ab50-4ff5-a503-ee55ad2a2502")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "BOOT"
+		(at 5.1 33.6 0)
+		(layer "Dwgs.User")
+		(uuid "3e14e8ca-8624-4099-99b2-d62d764ba2f9")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "RESET"
+		(at 5.1 38.6 0)
+		(layer "Dwgs.User")
+		(uuid "76332980-d0c7-4332-8e4c-92a50285c338")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "slide"
+		(at 10.25 44.5 0)
+		(layer "Dwgs.User")
+		(uuid "7d6b6d25-2741-44f7-bd16-251b1813de8e")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "−"
+		(at 20 38 0)
+		(layer "Dwgs.User")
+		(uuid "cf17c060-4853-4b54-9acf-02161d613a13")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "PLAY"
+		(at 29 38 0)
+		(layer "Dwgs.User")
+		(uuid "30aaf940-2000-4c71-b830-71cef1095fd4")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "TFT"
+		(at 31.5 17.8 0)
+		(layer "Dwgs.User")
+		(uuid "4d90585e-5d9c-45e6-9686-500e08c43adb")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "TFT FLEX ROUTE"
+		(at 32 27.5 0)
+		(layer "Dwgs.User")
+		(uuid "02991c1a-5184-4b11-b2a4-e394527533e6")
+		(effects
+			(font
+				(size 0.55 0.55)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "FPC"
+		(at 32 30 0)
+		(layer "Dwgs.User")
+		(uuid "a38489d5-5dc6-4bab-a402-07beaabb2b9f")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at 33.75 29 0)
+		(layer "Dwgs.User")
+		(uuid "ae7e3cc5-76ea-4a12-8f61-5abba195e73f")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "72 x 46 mm / FRONT PROJECTION"
+		(at 36 1 0)
+		(layer "Dwgs.User")
+		(uuid "785eb6c1-5ef6-4524-a4d7-a273125e7170")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "MODE"
+		(at 38 38 0)
+		(layer "Dwgs.User")
+		(uuid "d6335cb5-a4f3-42a0-9bfa-94900101b36a")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 47 38 0)
+		(layer "Dwgs.User")
+		(uuid "514dd66b-c938-40b9-b43d-026cf8ecbd93")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "microSD"
+		(at 59.5 38.5 0)
+		(layer "Dwgs.User")
+		(uuid "12ddc46b-7370-4723-8259-586693fd5ff9")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "4.4 mm"
+		(at 61.75 8.15 0)
+		(layer "Dwgs.User")
+		(uuid "174ecc9e-3ed0-4898-92a6-8779a41343f5")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "3.5 mm"
+		(at 64.75 22.5 0)
+		(layer "Dwgs.User")
+		(uuid "c63965bd-4525-4145-a860-30ce07d93fd3")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "IDC777"
+		(at 11.1 6.9 0)
+		(layer "Eco1.User")
+		(uuid "711e1742-37d2-4dbd-8258-f9eadec1972c")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "charger"
+		(at 11.5 27.5 0)
+		(layer "Eco1.User")
+		(uuid "9cdb9f0a-1515-4d4f-83b4-af498a2487be")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "battery"
+		(at 12 39.5 0)
+		(layer "Eco1.User")
+		(uuid "ff5d46f1-a23e-444d-841b-0292ab8d126c")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "buck"
+		(at 16.5 29.25 0)
+		(layer "Eco1.User")
+		(uuid "7ebae88b-309a-4557-bc7c-8981485eaac9")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "Inductor"
+		(at 21.25 30.05 0)
+		(layer "Eco1.User")
+		(uuid "ec78c84e-affc-46e6-adcd-9fbbdc94b343")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "RP2350"
+		(at 27.5 23.5 0)
+		(layer "Eco1.User")
+		(uuid "b3a308bb-5c26-49de-ab99-dcf3f51d43e3")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "flash"
+		(at 27.65 13.65 0)
+		(layer "Eco1.User")
+		(uuid "4fafae2d-e9eb-4352-8f0c-3b3ff5f80bfb")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "CLK"
+		(at 33.5 11.5 0)
+		(layer "Eco1.User")
+		(uuid "03b0e3e2-2876-4344-b77c-4e7e0e12efdc")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "I2S"
+		(at 35.3 18.9 0)
+		(layer "Eco1.User")
+		(uuid "c250c5f6-830e-42d1-98d3-cef76a677c12")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "I2C"
+		(at 36.5 24.5 0)
+		(layer "Eco1.User")
+		(uuid "5d43f278-96e6-4417-86eb-cec8cd9fa8cf")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LDO zone"
+		(at 41.5 31.5 0)
+		(layer "Eco1.User")
+		(uuid "20900306-7eac-4636-9ff6-d2e3f48088da")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "L DAC"
+		(at 45.5 6.5 0)
+		(layer "Eco1.User")
+		(uuid "b4cd2e54-acea-4ff8-ad73-763ff40ed0a0")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "R DAC"
+		(at 45.5 16.5 0)
+		(layer "Eco1.User")
+		(uuid "da6db52f-9561-4fd8-98b4-a699094f5a65")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SE DAC"
+		(at 53 22.5 0)
+		(layer "Eco1.User")
+		(uuid "3bbed885-681b-4881-873f-335d8acbb227")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "RF keepout reserve"
+		(at 6 7 0)
+		(layer "Eco2.User")
+		(uuid "0febcd97-be12-4982-be22-cc745796bea5")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "Battery 48×30, elevated"
+		(at 33 44 0)
+		(layer "Eco2.User")
+		(uuid "34b6139f-8d92-427d-8748-2da67e45d245")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(embedded_fonts no)
 )

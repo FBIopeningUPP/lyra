@@ -349,15 +349,9 @@
 		(uuid "d36e3749-cdea-4206-9623-05f075f912eb")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
+	(model "${KIPRJMOD}/../../libs/lyra.3dshapes/AUDIO-SMD_SJ-3523-SMT-TR.wrl"
+		(offset (xyz 0 -0.5 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 90))
 	)
 )
