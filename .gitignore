@@ -6,6 +6,7 @@ _autosave-*
 
 # KiCad backups & local history
 *-backups/
+_restore_backup*/
 .history/
 *.bak
 *.kicad_sch-bak
